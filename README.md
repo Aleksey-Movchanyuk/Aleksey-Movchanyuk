@@ -29,6 +29,7 @@ More posts on my [Medium blog](https://medium.com/@alex_m_datatogo).
 
 | Project | Pull Request | Result |
 |---|---|---|
+| [browserless](https://github.com/browserless/browserless) | [#5689](https://github.com/browserless/browserless/pull/5689) - clear a stale `SingletonLock` before launching Chrome | Merged |
 | [browserless](https://github.com/browserless/browserless) | [#5747](https://github.com/browserless/browserless/pull/5747) - `TIMEOUT=-1` now disables the per-job timeout instead of firing it after 1ms | Merged |
 | [browserless](https://github.com/browserless/browserless) | [#5674](https://github.com/browserless/browserless/pull/5674) - `TOKEN_HEADER` opt-in setting to safely accept a token from the URL | Merged, shipped in v2.63.0 |
 | [browserless](https://github.com/browserless/browserless) | [#5616](https://github.com/browserless/browserless/pull/5616) - per-session CPU/memory monitoring (full process tree, not just the main process) | Merged, shipped in v2.63.0 |
