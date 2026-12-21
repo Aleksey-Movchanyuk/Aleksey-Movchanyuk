@@ -3,7 +3,7 @@
 
 I design and build data platforms - PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, and dbt - with a focus on correctness and security. I'm currently building [KeyShred](https://github.com/keyshred-io/keyshred), an open-source crypto-shredding encryption layer for the lakehouse, and I contribute to data-quality tooling (Great Expectations).
 
-I also work on data acquisition — extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), document parsing, and browser automation (I contribute to Browserless).
+I also work on data acquisition - extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), document parsing, and browser automation (I contribute to Browserless).
 
 Outside of my day job I write about data engineering and the tools I build and use.
 
@@ -12,7 +12,7 @@ Outside of my day job I write about data engineering and the tools I build and u
 
 ### 🚀 Projects
 
-- **[KeyShred](https://github.com/keyshred-io/keyshred)** ![](https://img.shields.io/github/stars/keyshred-io/keyshred.svg?cacheSeconds=86400) — crypto-shredding for the lakehouse: per-subject field encryption for Parquet/lakehouse data, so erasing someone means destroying their key, not rewriting files. DuckDB-first query path, Python package, hash-chained audit log.
+- **[KeyShred](https://github.com/keyshred-io/keyshred)** ![](https://img.shields.io/github/stars/keyshred-io/keyshred.svg?cacheSeconds=86400) - crypto-shredding for the lakehouse: per-subject field encryption for Parquet/lakehouse data, so erasing someone means destroying their key, not rewriting files. DuckDB-first query path, Python package, hash-chained audit log.
 
 ---
 
