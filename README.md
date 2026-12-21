@@ -1,8 +1,7 @@
 ### Hi there 👋
 
-Hi there 👋
 
-I design and build data platforms — PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, and dbt — with a focus on correctness and security. I'm currently building [KeyShred](https://github.com/keyshred-io/keyshred), an open-source crypto-shredding encryption layer for the lakehouse, and I contribute to data-quality tooling (Great Expectations).
+I design and build data platforms - PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, and dbt - with a focus on correctness and security. I'm currently building [KeyShred](https://github.com/keyshred-io/keyshred), an open-source crypto-shredding encryption layer for the lakehouse, and I contribute to data-quality tooling (Great Expectations).
 
 I also work on data acquisition — extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), document parsing, and browser automation (I contribute to Browserless).
 
