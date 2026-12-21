@@ -1,11 +1,12 @@
 ### Hi there 👋
 
-I'm a Senior Data Engineer specializing in data warehousing, BI, and ETL - building data platforms with PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, dbt, and Tableau, with contributions to Great Expectations for data quality.
+Hi there 👋
 
-I also focus on data acquisition - extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), parsing and extracting data from documents (PDF and other formats), and browser automation with tools like Browserless, Playwright, and others.
+I design and build data platforms — PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, and dbt — with a focus on correctness and security. I'm currently building [KeyShred](https://github.com/keyshred-io/keyshred), an open-source crypto-shredding encryption layer for the lakehouse, and I contribute to data-quality tooling (Great Expectations).
 
-Outside of work I contribute to open-source projects I rely on day to day, and write about data engineering, automation, and the tools I use.
+I also work on data acquisition — extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), document parsing, and browser automation (I contribute to Browserless).
 
+Outside of my day job I write about data engineering and the tools I build and use.
 
 
 ---
