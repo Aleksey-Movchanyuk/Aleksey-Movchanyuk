@@ -10,6 +10,12 @@ Outside of work I contribute to open-source projects I rely on day to day, and w
 
 ---
 
+### 🚀 Projects
+
+- **[KeyShred](https://github.com/keyshred-io/keyshred)** — crypto-shredding for the lakehouse: per-subject field encryption for Parquet/lakehouse data, so erasing someone means destroying their key, not rewriting files. DuckDB-first query path, Python package, hash-chained audit log. *Early development (v0.0.x), started December 2026.*
+
+---
+
 ### ✍️ Articles
 
 - **[Understanding MySQL Table Partitioning: Types and Examples](https://medium.com/@alex_m_datatogo/understanding-mysql-table-partitioning-types-and-examples-d094a77cc19c)** - Medium
