@@ -10,7 +10,7 @@ Outside of my day job I write about data engineering and the tools I build and u
 
 ---
 
-### 🚀 Projects
+### 🚀 Projects - Active Author / Maintainer
 
 - **[KeyShred](https://github.com/keyshred-io/keyshred)** ![](https://img.shields.io/github/stars/keyshred-io/keyshred.svg?cacheSeconds=86400) - crypto-shredding for the lakehouse: per-subject field encryption for Parquet/lakehouse data, so erasing someone means destroying their key, not rewriting files. DuckDB-first query path, Python package, hash-chained audit log.
 
