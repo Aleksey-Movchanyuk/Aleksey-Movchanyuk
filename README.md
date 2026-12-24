@@ -1,9 +1,9 @@
 ### Hi there 👋
 
 
-I design and build data platforms - PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, and dbt - with a focus on correctness and security. I'm currently building [KeyShred](https://github.com/keyshred-io/keyshred), an open-source crypto-shredding encryption layer for the lakehouse, and I contribute to data-quality tooling (Great Expectations).
+I work on the database and data-platform layer itself, not just the pipelines and reports built on top of it. Day to day that means building data platforms - PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, dbt. On the side, it means contributing to the engines and tools themselves: a merged pull request to [DuckDB](https://github.com/duckdb/duckdb)'s core engine, fixes to [browserless](https://github.com/browserless/browserless)'s session/process internals, and data-quality tooling ([Great Expectations](https://github.com/fivetran/great_expectations)). I'm currently building [KeyShred](https://github.com/keyshred-io/keyshred) - an open-source crypto-shredding encryption layer for the lakehouse, shipped as a DuckDB extension and Rust SDK, not an app built on top of one.
 
-I also work on data acquisition - extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), document parsing, and browser automation (I contribute to Browserless).
+I also work on data acquisition - extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), document parsing, and browser automation.
 
 Outside of my day job I write about data engineering and the tools I build and use.
 
@@ -36,6 +36,7 @@ More posts on my [Medium blog](https://medium.com/@alex_m_datatogo).
 
 | Project | Pull Request | Result |
 |---|---|---|
+| [DuckDB](https://github.com/duckdb/duckdb) | [#29539](https://github.com/duckdb/duckdb/pull/29539) - regression tests for `fsum`/`favg` with infinite inputs | Merged |
 | [browserless](https://github.com/browserless/browserless) | [#5689](https://github.com/browserless/browserless/pull/5689) - clear a stale `SingletonLock` before launching Chrome | Merged |
 | [browserless](https://github.com/browserless/browserless) | [#5747](https://github.com/browserless/browserless/pull/5747) - `TIMEOUT=-1` now disables the per-job timeout instead of firing it after 1ms | Merged |
 | [browserless](https://github.com/browserless/browserless) | [#5674](https://github.com/browserless/browserless/pull/5674) - `TOKEN_HEADER` opt-in setting to safely accept a token from the URL | Merged, shipped in v2.63.0 |
