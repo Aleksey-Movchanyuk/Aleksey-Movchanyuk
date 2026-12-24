@@ -3,11 +3,7 @@
 
 Started out writing embedded software for rocket guidance computers - real-time, no second attempts if the math was wrong. These days I point that same instinct at data platforms and databases: correctness first, then speed.
 
-That means building data platforms - PostgreSQL, Citus (columnar), DuckDB, BigQuery, Airflow, dbt - and contributing to the engines and tools themselves: a merged pull request to [DuckDB](https://github.com/duckdb/duckdb)'s core engine, fixes to [browserless](https://github.com/browserless/browserless)'s session/process internals, and data-quality tooling ([Great Expectations](https://github.com/fivetran/great_expectations)). I'm currently building [KeyShred](https://github.com/keyshred-io/keyshred) - an open-source crypto-shredding encryption layer for the lakehouse, shipped as a DuckDB extension and Rust SDK, not an app built on top of one.
-
-I also work on data acquisition - extracting data from a wide range of sources: web scraping, gRPC (real-time blockchain event streaming), document parsing, and browser automation.
-
-Outside of my day job I write about data engineering and the tools I build and use.
+These days that's [DuckDB](https://github.com/duckdb/duckdb), Rust, and high-speed data processing. I'm building [KeyShred](https://github.com/keyshred-io/keyshred) - an open-source crypto-shredding encryption layer for the lakehouse, shipped as a DuckDB extension and Rust SDK.
 
 ---
 
