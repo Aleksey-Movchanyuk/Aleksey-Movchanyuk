@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 
-Started out writing embedded software for rocket guidance computers. These days that's high-speed data processing, Postgres, DuckDB, dbt, C++, Rust. 
+Started out writing embedded software for rocket guidance computers. These days that's data engineering: Postgres, DuckDB, dbt, C++, Rust. 
 
 I'm building [KeyShred](https://github.com/keyshred-io/keyshred) - an open-source crypto-shredding encryption layer for the lakehouse, shipped as a DuckDB extension and Rust SDK.
 
