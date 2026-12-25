@@ -2,6 +2,7 @@
 
 
 Started out writing embedded software for rocket guidance computers. These days that's [DuckDB](https://github.com/duckdb/duckdb), Rust, and high-speed data processing. 
+
 I'm building [KeyShred](https://github.com/keyshred-io/keyshred) - an open-source crypto-shredding encryption layer for the lakehouse, shipped as a DuckDB extension and Rust SDK.
 
 ---
